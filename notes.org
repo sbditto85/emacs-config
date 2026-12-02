@@ -32,6 +32,7 @@ Last resort: `./clean.sh`, then restart to rebuild everything from the lock file
 
 * TO DO
 
+- [ ] List buffers doesn't show other workspace buffers anymore
 - [ ] When I `C-o` after searching and hit enter on the file name it opens it in a new window instead of just using the current open buffer
 - [ ] Git review when renamed it shows the whole file as green rather than just the delta
 - [ ] Git review allows you to comment on things and then generate a output of the comments with file names and locations to pass to Claude to fix things
