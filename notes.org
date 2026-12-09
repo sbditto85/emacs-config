@@ -45,7 +45,6 @@ Last resort: `./clean.sh`, then restart to rebuild everything from the lock file
 - [ ] https://github.com/mwac-dev/grease.el
 - [ ] Not loading PNG on WSGR OSX
 - [ ] `project-forget-project` create an alias for remove or delete project
-- [ ] In the file path if it sees "controls" or "export" do not shorten it
 - [ ] Close all other project buffers doesn't seem to work correctly
 
 * Archived                                                         :ARCHIVE:

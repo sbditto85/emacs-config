@@ -571,6 +571,18 @@ The default configuration is quite good but you can check out the [[https://gith
   (setq doom-modeline-time nil)
   (setq doom-modeline-battery nil)
   (setq doom-modeline-buffer-file-name-style 'truncate-with-project)
+
+  ;; Directories whose names should never be shortened in the file path,
+  ;; e.g. project/lib/foo.el instead of project/l/foo.el.
+  (defvar custom/modeline-unshortened-dirs '("controls" "export" "test" "lib" "src" "app")
+    "Directory names doom-modeline shows in full instead of shortening.")
+
+  ;; shrink-path shortens each directory with this function, one name at a time.
+  (defun custom/shrink-path-keep-dirs (fn str)
+    (if (member str custom/modeline-unshortened-dirs)
+        str
+      (funcall fn str)))
+  (advice-add 'shrink-path--truncate :around #'custom/shrink-path-keep-dirs)
   )
 
 #+end_src
